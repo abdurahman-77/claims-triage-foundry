@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest an improvement or a new specialist agent
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: For a new specialist, name its single tool and the external system it calls.

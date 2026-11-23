@@ -1,0 +1,19 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the claim_id and trace ID (operation_Id) if available. Do not paste personal data.
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit

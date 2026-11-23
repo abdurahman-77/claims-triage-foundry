@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/abdurahman-77/claims-triage-foundry/schemas/claim.schema.json",
+  "title": "Claim",
+  "description": "Flat insurance claim submitted for triage.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["claim_id", "policy_number", "incident_date", "description", "estimate_gbp"],
+  "properties": {
+    "claim_id": { "type": "string", "pattern": "^CLM-[0-9]{6,}$", "examples": ["CLM-000123"] },
+    "policy_number": { "type": "string", "pattern": "^POL-[A-Z0-9]{6,}$", "examples": ["POL-UK12345"] },
+    "incident_date": { "type": "string", "format": "date", "description": "ISO 8601 date; not in the future" },
+    "description": { "type": "string", "minLength": 10, "maxLength": 5000 },
+    "estimate_gbp": { "type": "number", "exclusiveMinimum": 0, "maximum": 10000000 }
+  }
+}
