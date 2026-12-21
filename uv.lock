@@ -904,15 +904,15 @@ wheels = [
 
 [[package]]
 name = "azure-cosmos"
-version = "4.17.1"
+version = "4.17.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "azure-core" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d0/6d/5604820fa3417d98e61c57d07447500fce600d10695bed02f396c2d548b7/azure_cosmos-4.17.1.tar.gz", hash = "sha256:d692928a54d88163e96d41d8f899229ca2f6a6bf21973ece2bfc1f72d4b4edd8", size = 2494950, upload-time = "2026-09-16T22:21:15.154Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e2/7d/c43d573226d12812ff6be396ec1b0fc7cab964dbd562a9dc7ead06e5046f/azure_cosmos-4.17.2.tar.gz", hash = "sha256:3754c0499cd3a59eec12d8f7dbac91981ecb1dd7ca4982cde5dfb0041424d8cd", size = 2524219, upload-time = "2026-12-16T15:47:29.422Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ca/04/d99d0b32c9265d0890b071fc062ae76c0dedc94a8071b9c36c8b0962d6a2/azure_cosmos-4.17.1-py3-none-any.whl", hash = "sha256:a33b796d055d1923b6dc7b6195aa1cfb5ae786dbc38771bb4ad702b0e5ec18db", size = 505766, upload-time = "2026-09-16T22:21:17.575Z" },
+    { url = "https://files.pythonhosted.org/packages/3f/9a/8336d08b577677ff4be14e01e07adba7e10121a0814b1ae352fa1dd304ed/azure_cosmos-4.17.2-py3-none-any.whl", hash = "sha256:5534bc48e477b4d1c3568058b3ea6889871269730d8b0bb3c9f10a74f4123ef2", size = 508329, upload-time = "2026-12-16T15:47:31.706Z" },
 ]
 
 [[package]]
@@ -989,7 +989,7 @@ wheels = [
 
 [[package]]
 name = "azure-identity"
-version = "1.27.0"
+version = "1.27.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "azure-core" },
@@ -998,14 +998,14 @@ dependencies = [
     { name = "msal-extensions" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cf/33/0b881d0093d64c965bb20fcf71b806c7097881b544a2a55d519cdcf3bab9/azure_identity-1.27.0.tar.gz", hash = "sha256:6a4c50e25e8e9a47b324a95ad024897e56cb3c6241e0094e93b126a2bf71edc5", size = 331360, upload-time = "2026-10-26T21:17:39.095Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d9/39/c0fe0bf8ebcae3dfbd2490718a0a427b5c625f6b81dadad022c38a2f0cc7/azure_identity-1.27.1.tar.gz", hash = "sha256:27f2bab0b12b159128ea9d8c3b4afeb4b15254f042d8935f031f953b27454e23", size = 335193, upload-time = "2026-12-01T18:06:44.605Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/29/1e/6a2fe486576f41884a120ef7b2c3774f334f9143402fb73650c67db94ddd/azure_identity-1.27.0-py3-none-any.whl", hash = "sha256:92fd2a93c0d2f777dac6c04e5fd7d5734f6643582b983544ef66b4575844e46d", size = 203474, upload-time = "2026-10-26T21:17:40.92Z" },
+    { url = "https://files.pythonhosted.org/packages/63/d9/30dc4648e8655a1c8bc8961f03e26bb486970a87feb48e8fff0e63630deb/azure_identity-1.27.1-py3-none-any.whl", hash = "sha256:a6b87817ee08c59e79bc082698b247ab26ee9db368322437acb623fb29b21b13", size = 204086, upload-time = "2026-12-01T18:06:46.773Z" },
 ]
 
 [[package]]
 name = "azure-monitor-opentelemetry"
-version = "1.8.12"
+version = "1.8.13"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "azure-core" },
@@ -1023,14 +1023,14 @@ dependencies = [
     { name = "opentelemetry-resource-detector-azure" },
     { name = "opentelemetry-sdk" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5b/8a/66b5b46d764143a65097695e55f13616f512d5b5c089bc0f6d20c1610fbd/azure_monitor_opentelemetry-1.8.12.tar.gz", hash = "sha256:37e4a71b8b2626417a54c5aa1448a26ccdbdee1082f80233e338817b3b62e624", size = 82049, upload-time = "2026-11-06T01:33:50.368Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a7/c6/3087fb634e0f073e448cb03b1d766c1684a1bdfee7a431615b4f8fbdc166/azure_monitor_opentelemetry-1.8.13.tar.gz", hash = "sha256:9e6d199de561b97815c9fb67e6a500b1f272c5870c3cd1a5c469c707817468af", size = 83825, upload-time = "2026-12-14T18:54:09.821Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d0/9f/e570f5c0d8e5acf69fc75efc5cb5209cc00e5f4b5f6f30fed7f31846a7df/azure_monitor_opentelemetry-1.8.12-py3-none-any.whl", hash = "sha256:f90fd05a2bb57a5c94a35886d675aa47f26af32c5c79441eae27e65c0a39b9d7", size = 43124, upload-time = "2026-11-06T01:33:51.804Z" },
+    { url = "https://files.pythonhosted.org/packages/35/4e/e42c36545ef9a77ced50b52f053a7f8d4f9fe103c4b150e17dd3c0da0834/azure_monitor_opentelemetry-1.8.13-py3-none-any.whl", hash = "sha256:3c2e5d08903c9b062ea267352a611e942467b5f67c7ddb34df333b545a2b72a0", size = 43161, upload-time = "2026-12-14T18:54:11.701Z" },
 ]
 
 [[package]]
 name = "azure-monitor-opentelemetry-exporter"
-version = "1.0.0b59"
+version = "1.0.0b61"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "azure-core" },
@@ -1039,10 +1039,11 @@ dependencies = [
     { name = "opentelemetry-api" },
     { name = "opentelemetry-sdk" },
     { name = "psutil" },
+    { name = "pywin32", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/47/f1/14baca95c4b8a0fc4fb4e57644e9c37d6f2ed08f6d3e5f344750a2209b89/azure_monitor_opentelemetry_exporter-1.0.0b59.tar.gz", hash = "sha256:0dfaec6b1aada54a4c8f4572fd1e1da67609459caf418298b5d91b4c67c0282e", size = 369603, upload-time = "2026-11-05T20:51:56.639Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c4/50/d91d3242fd4d3b7fd6bdda528833b37e3e0adc290ce6009d369a69e6f6fe/azure_monitor_opentelemetry_exporter-1.0.0b61.tar.gz", hash = "sha256:4f089ff78b09c03b4441fba3b8dce5ff1e82eb4ac6d076dbac0ed1626abbb1fb", size = 445682, upload-time = "2026-12-10T20:45:26.913Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e5/d2/946debf3b9e536813e62420c3888e5b371341b07d9c6daf7965442b26855/azure_monitor_opentelemetry_exporter-1.0.0b59-py2.py3-none-any.whl", hash = "sha256:e831b74132fb899e640cddbb340f0fbfe11937f788715ce3f0acd120c8e91227", size = 259551, upload-time = "2026-11-05T20:51:58.42Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/ac/1d575aac5af20269c7527af333595a420f82fd3010c57255ec6e9d9f1107/azure_monitor_opentelemetry_exporter-1.0.0b61-py2.py3-none-any.whl", hash = "sha256:ef834d47698e6930f5f0cc3e267ad3eec17f4054b6a8c1d798520a4d94a78bea", size = 282971, upload-time = "2026-12-10T20:45:28.63Z" },
 ]
 
 [[package]]
